@@ -29,10 +29,10 @@
 ```javascript
 const sahasGamage = {
     pronouns: "He/Him",
-    role: "Fullstack Developer & UI/UX Designer",
+    role: "Fullstack Developer & Web3 creator",
     focus: ["Clean Code", "Modern Web Architecture", "Creative Design"],
-    portfolio: "https://SGamage.site",
-    philosophy: "Turn complex problems into simple, beautiful solutions."
+    portfolio: "https://SGamage.me",
+    philosophy: "Turn complex problems into simple : beautiful solutions."
 };
 ```
 
