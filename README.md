@@ -28,15 +28,22 @@
 
 ```javascript
 const sahasGamage = {
-    pronouns: "He/Him",
-    location: "Sri Lanka",
-    role: "Fullstack Developer & Web3 Creator",
-    focus: ["Web3 Telegram Bots", "Serverless Web Apps", "Creative Design"],
-    portfolio: "https://SGamage.me",
-    philosophy: "Turn complex problems into simple, beautiful solutions."
+  pronouns: "He/Him",
+  location: "Sri Lanka",
+  role: [
+    "Fullstack Developer",
+    "Web3 Creator"
+  ],
+  focus: [
+    "Web3 Telegram Bots",
+    "Serverless Web Apps",
+    "Creative Design"
+  ],
+  portfolio: "SGamage.me"
 };
 ```
 
+* 💡 Turning complex problems into **simple, beautiful solutions**
 * 🚀 Building **Web3 Telegram bots** with TypeScript on **Cloudflare Workers**
 * 🧠 Passionate about **Software Architecture, Web Technologies & Modern UI/UX**
 * 💬 Ask me about **TypeScript, JavaScript, Node.js, Java & Design**
