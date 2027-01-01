@@ -96,7 +96,7 @@ const sahasGamage = {
 ### 📬 Connect with Me  
 
 <div align="center">
-  <a href="https://SGamage.site" target="_blank">
+  <a href="sg-showcase.pages.dev" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-SGamage.site-091519?style=for-the-badge&logo=google-chrome&logoColor=61DAFB&labelColor=050b0d" alt="Portfolio" />
   </a>
   &nbsp;
